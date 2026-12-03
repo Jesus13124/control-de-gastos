@@ -1,0 +1,16 @@
+# Entorno virtual
+.venv/
+
+# Archivos temporales de python
+__pycache__/
+*.py[cod]
+
+# Datos personales y respaldos
+gastos.json
+gastos.json.bak
+
+# Configuracion del editor
+.vscode/
+
+# Archivo experimental
+prueba_grafica.py
